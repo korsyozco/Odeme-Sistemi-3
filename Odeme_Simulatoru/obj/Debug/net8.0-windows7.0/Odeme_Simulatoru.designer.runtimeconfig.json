@@ -12,8 +12,8 @@
       }
     ],
     "additionalProbingPaths": [
-      "C:\\Users\\infof\\.dotnet\\store\\|arch|\\|tfm|",
-      "C:\\Users\\infof\\.nuget\\packages"
+      "C:\\Users\\Korsyozc\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\Korsyozc\\.nuget\\packages"
     ],
     "configProperties": {
       "CSWINRT_USE_WINDOWS_UI_XAML_PROJECTIONS": false,

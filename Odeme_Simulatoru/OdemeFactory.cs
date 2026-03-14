@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection.Metadata;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -16,8 +17,12 @@ namespace Odeme_Simulatoru
                 case OdemeTuru.KrediKarti:
                     return new KrediKarti();
 
-                // Nakit ve Havaleyi siz ekleyiniz
-        
+                case OdemeTuru.Nakit:
+                    return new Nakit();
+
+                case OdemeTuru.Havale:
+                    return new Havale();
+
 
 
                 default:

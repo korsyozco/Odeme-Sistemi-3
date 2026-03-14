@@ -64,3 +64,19 @@ D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru\obj\Debug\net8.0-windows
 D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.pdb
 D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.genruntimeconfig.cache
 D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\ref\Odeme_Simulatoru.dll
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.exe
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.deps.json
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.runtimeconfig.json
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.dll
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.pdb
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.Form1.resources
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.csproj.GenerateResource.cache
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.AssemblyInfoInputs.cache
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.AssemblyInfo.cs
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.csproj.CoreCompileInputs.cache
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.dll
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\refint\Odeme_Simulatoru.dll
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.pdb
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.genruntimeconfig.cache
+C:\Users\Korsyozc\Desktop\Odeme Sistemi v3\Odeme_Simulatoru\obj\Debug\net8.0-windows7.0\ref\Odeme_Simulatoru.dll

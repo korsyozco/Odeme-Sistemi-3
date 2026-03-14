@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Odeme_Simulatoru")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cbd8d1436adca6d8be83c975e919acbc3534089e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a8b74b2732c1ac8c212f319b0f88916dca92b62b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Odeme_Simulatoru")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Odeme_Simulatoru")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
